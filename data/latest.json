@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-01T09:30:09+00:00",
- "generated_at_kst": "2026-12-01T18:30:09+09:00",
+ "generated_at_utc": "2026-12-02T16:20:11+00:00",
+ "generated_at_kst": "2026-12-03T01:20:11+09:00",
  "source_status": {
   "HackerNews": {
    "ok": true,
@@ -39,91 +39,595 @@
    "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/programming/top/.rss?t=day"
   }
  },
- "total_items": 103,
+ "total_items": 102,
  "items": [
   {
+   "source": "WSJ-Markets",
+   "title": "Bank of Montreal Boosts Dividend After Rise in Quarterly Profit",
+   "url": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
+   "summary": "Bank of Montreal bumped up its dividend for a second time in a year as the Canadian lender maintained a strong balance sheet and logged another quarter of rising earnings and a lower credit-loss provision.",
+   "published_utc": "2026-12-02T16:03:00+00:00"
+  },
+  {
    "source": "NYT-Business",
-   "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
-   "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
-   "summary": "L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.",
-   "published_utc": "2026-12-01T09:14:53+00:00"
+   "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
+   "url": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html",
+   "summary": "The prime minister, Pedro Sánchez, oversaw one of Europe’s most aggressive moves to clean power. Now, questions are emerging about a prospective conservative government’s policies.",
+   "published_utc": "2026-12-02T15:56:14+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
+   "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
+   "summary": "The billionaire investor, who died on Tuesday at 96, favored long-term holdings in strong brands with loyal customers, like himself.",
+   "published_utc": "2026-12-02T15:44:53+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
+   "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+   "summary": "Their bond, forged at a party in 1991, endured for decades although it was tested in recent years amid revelations of Mr. Gates’s ties to Jeffrey Epstein.",
+   "published_utc": "2026-12-02T15:43:06+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+   "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+   "summary": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+   "published_utc": "2026-12-02T15:35:24+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Tim Teter, Nvidia’s Top Lawyer, to Testify to Congress Behind Closed Doors",
+   "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+   "summary": "Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.",
+   "published_utc": "2026-12-02T15:32:59+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+   "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+   "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+   "published_utc": "2026-12-02T15:28:26+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
+   "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
+   "summary": "As a student of value investing at Columbia University, our columnist picked up some wisdom from the Oracle of Omaha.",
+   "published_utc": "2026-12-02T15:27:19+00:00"
   },
   {
    "source": "WSJ-Markets",
-   "title": "Stock Market Today: Stock Futures Edge Up",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
-   "summary": "AI recovery looks set to continue",
-   "published_utc": "2026-12-01T08:46:18+00:00"
+   "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
+   "url": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=rss_markets_main",
+   "summary": "Luminaries across corporate America and Wall Street put the legendary investor’s advice to work.",
+   "published_utc": "2026-12-02T15:13:00+00:00"
   },
   {
-   "source": "NYT-World",
-   "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
-   "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-   "summary": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
-   "published_utc": "2026-12-01T08:42:04+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
-   "summary": "Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.",
-   "published_utc": "2026-12-01T08:33:26+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-   "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-   "summary": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
-   "published_utc": "2026-12-01T08:28:57+00:00"
+   "source": "WSJ-World",
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "url": "https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc?mod=rss_worldnews",
+   "summary": "Secretary of State Marco Rubio endorsed a Polish bid to intercept Russian missiles or drones over Ukraine—before they reach alliance territory.",
+   "published_utc": "2026-12-02T14:56:00+00:00"
   },
   {
    "source": "WSJ-Tech",
-   "title": "Israel, Qatar to Get Up to 500,000 U.S.-Made Chips Combined for AI Build-Out",
-   "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology",
-   "summary": "The U.S. ramped up semiconductor exports to the Middle East, with an Nvidia deal to build out AI infrastructure in Israel coming shortly after Washington approved sales of advanced chips to Qatar.",
-   "published_utc": "2026-12-01T08:19:00+00:00"
+   "title": "Nvidia’s General Counsel Briefs Lawmakers on Chip-Smuggling Allegations",
+   "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
+   "summary": "Tim Teter’s appearance before House committee leaders follows a marathon session with CEO Jensen Huang on security concerns.",
+   "published_utc": "2026-12-02T14:51:00+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Amazon Embraces Open Model Boom",
+   "url": "https://www.wsj.com/cio-journal/amazon-embraces-open-model-boom-c26f8bdb?mod=rss_Technology",
+   "summary": "Plus, in an age of AI, Warren Buffett was a testament to human intelligence",
+   "published_utc": "2026-12-02T14:38:00+00:00"
   },
   {
    "source": "NYT-World",
-   "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-   "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-   "summary": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
-   "published_utc": "2026-12-01T06:07:08+00:00"
+   "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+   "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+   "published_utc": "2026-12-02T14:37:05+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "summary": "HN 303점 · 댓글 406개 · https://news.ycombinator.com/item?id=50729515",
+   "published_utc": "2026-12-02T14:34:39Z"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "​​Practical Gifts From a Tech Columnist’s List",
+   "url": "https://www.wsj.com/tech/personal-tech/practical-gifts-from-a-tech-columnists-list-b083df67?mod=rss_Technology",
+   "summary": "The useful items on my personal wish list. Plus, ChatGPT’s agent expansion, scheduling WhatsApp messages, and how to spare your Spotify Wrapped from your kids’ music.",
+   "published_utc": "2026-12-02T14:30:00+00:00"
   },
   {
    "source": "NYT-World",
-   "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-   "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-   "summary": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
-   "published_utc": "2026-12-01T06:04:05+00:00"
+   "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+   "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+   "summary": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+   "published_utc": "2026-12-02T14:28:57+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+   "url": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+   "summary": "Even before the Jensen Huang scandal, intelligence officers and major tech firms worried about a growing threat from foreign adversaries. The Trump administration showed little interest.",
+   "published_utc": "2026-12-02T14:14:44+00:00"
   },
   {
    "source": "NYT-World",
-   "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-   "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-   "summary": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
-   "published_utc": "2026-12-01T05:01:06+00:00"
+   "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+   "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+   "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
+   "published_utc": "2026-12-02T14:04:30+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "What Warren Buffett Meant for Business, Markets and More",
+   "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+   "summary": "Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.",
+   "published_utc": "2026-12-02T13:29:26+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+   "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+   "summary": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
+   "published_utc": "2026-12-02T13:00:06+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "summary": "HN 490점 · 댓글 212개 · https://news.ycombinator.com/item?id=50728302",
+   "published_utc": "2026-12-02T12:37:23Z"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "The Morning Risk Report: Google’s AI School Push Faces Backlash",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=rss_Technology",
+   "summary": "Plus: Banking watchdogs defend cyber plans and Jensen Huang testifies in Washington.",
+   "published_utc": "2026-12-02T12:34:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
+   "url": "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb?mod=rss_markets_main",
+   "summary": "Bank of Nova Scotia logged another quarter of higher earnings thanks to stronger income from its global wealth management and Canadian banking operations as with a drop in the lender’s credit-loss provision.",
+   "published_utc": "2026-12-02T11:49:00+00:00"
   },
   {
    "source": "NYT-World",
-   "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-   "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-   "published_utc": "2026-12-01T02:55:10+00:00"
+   "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+   "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+   "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+   "published_utc": "2026-12-02T11:43:46+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Warren Buffett’s Words of Investing Wisdom",
+   "url": "https://www.wsj.com/finance/investing/warren-buffetts-words-of-investing-wisdom-481757ae?mod=rss_markets_main",
+   "summary": "Plus, Nvidia’s Huang sees no evil",
+   "published_utc": "2026-12-02T11:40:00+00:00"
   },
   {
    "source": "WSJ-World",
-   "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
-   "url": "https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23?mod=rss_worldnews",
-   "summary": "A young doctor tries to keep her sanity while caring for refugees in Kenya. “How can I leave this place? These people need someone.”",
-   "published_utc": "2026-12-01T02:00:00+00:00"
+   "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+   "url": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=rss_worldnews",
+   "summary": "Plus, the NYSE and Nasdaq rivalry shifts to a new battleground, and MLB’s lockout threatens the coming season—here is what to know.",
+   "published_utc": "2026-12-02T11:02:00+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+   "summary": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
+   "published_utc": "2026-12-02T10:32:07+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Bipartisan Energy Bill Has Many Winners",
+   "url": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
+   "summary": "Easier permitting will benefit renewable energy and traditional energy infrastructure alike.",
+   "published_utc": "2026-12-02T10:30:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
+   "url": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=rss_markets_main",
+   "summary": "Over the decades, the Berkshire Hathaway boss transformed the company’s annual event into a cultural phenomenon that drew superfans, celebrities and Wall Street followers.",
+   "published_utc": "2026-12-02T10:30:00+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
+   "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html",
+   "summary": "Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.",
+   "published_utc": "2026-12-02T10:04:20+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
+   "summary": "Nasdaq opens lower, while the dollar and oil prices rally",
+   "published_utc": "2026-12-02T10:04:20+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+   "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+   "summary": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
+   "published_utc": "2026-12-02T10:03:05+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
+   "url": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
+   "summary": "China’s imports of oil through the strait were higher than before the war. Oil flows to India and South Korea have also bounced back.",
+   "published_utc": "2026-12-02T10:02:23+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "The World Has a Fertilizer Crisis. These Farmers Have a Solution.",
+   "url": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
+   "summary": "A large-scale program in southern India has spared farmers from shortages of fertilizer by using locally available, natural ingredients.",
+   "published_utc": "2026-12-02T10:01:12+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "summary": "HN 439점 · 댓글 93개 · https://news.ycombinator.com/item?id=50726701",
+   "published_utc": "2026-12-02T08:41:23Z"
+  },
+  {
+   "source": "NYT-World",
+   "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+   "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+   "summary": "The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.",
+   "published_utc": "2026-12-02T06:19:42+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+   "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+   "summary": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+   "published_utc": "2026-12-02T05:22:51+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+   "summary": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+   "published_utc": "2026-12-02T05:11:24+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Five Takeaways From Jensen Huang’s Marathon Interview With Lawmakers",
+   "url": "https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4?mod=rss_Technology",
+   "summary": "Nvidia’s chief executive was largely evasive and repeated “I don’t know,” but his responses showed a close relationship with the White House.",
+   "published_utc": "2026-12-02T05:11:00+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+   "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+   "summary": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
+   "published_utc": "2026-12-02T05:01:07+00:00"
   },
   {
    "source": "WSJ-World",
-   "title": "How Spain’s Far-Right Vox Captured Young Voters",
-   "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
-   "summary": "Disillusioned young adults propelled the nationalist party to the brink of a coalition government.",
-   "published_utc": "2026-12-01T01:02:00+00:00"
+   "title": "Russian Experts Are Helping Iran With ICBM Technologies",
+   "url": "https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66?mod=rss_worldnews",
+   "summary": "Moscow’s assistance could eventually put the U.S. and all of Europe within range of Tehran’s arsenal.",
+   "published_utc": "2026-12-02T05:00:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
+   "url": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
+   "summary": "The legendary financial guru spoke so prolifically for so many years that if you had a finance question, there is a good chance he has answered it.",
+   "published_utc": "2026-12-02T04:59:00+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
+   "url": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
+   "summary": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.",
+   "published_utc": "2026-12-02T04:30:05+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+   "summary": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+   "published_utc": "2026-12-02T03:52:13+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "TinyGo 0.45.0",
+   "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "summary": "HN 270점 · 댓글 37개 · https://news.ycombinator.com/item?id=50724771",
+   "published_utc": "2026-12-02T03:49:59Z"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+   "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+   "summary": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.",
+   "published_utc": "2026-12-02T03:34:40+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Plan to Transform India’s Parliament Passes Its First Test",
+   "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+   "summary": "The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.",
+   "published_utc": "2026-12-02T03:08:55+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+   "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+   "published_utc": "2026-12-02T03:01:52+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "The Political Odd Couple Poised to Govern Spain",
+   "url": "https://www.wsj.com/world/europe/the-political-odd-couple-poised-to-govern-spain-20daeccf?mod=rss_worldnews",
+   "summary": "Alberto Núñez Feijóo won recent elections by presenting himself as pragmatic and reserved, while his likely coalition partner is a firebrand.",
+   "published_utc": "2026-12-02T03:00:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
+   "url": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
+   "summary": "Both exchanges are launching their own plans to offer investors digital tokens that represent traditional shares.",
+   "published_utc": "2026-12-02T03:00:00+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "OpenMono: The open-source mono font",
+   "url": "https://openmono.com/",
+   "summary": "HN 300점 · 댓글 90개 · https://news.ycombinator.com/item?id=50724381",
+   "published_utc": "2026-12-02T02:50:06Z"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+   "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+   "summary": "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.",
+   "published_utc": "2026-12-02T02:45:54+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
+   "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
+   "summary": "Jensen Huang appeared on Capitol Hill to address allegations the company knew about chip smuggling into China.",
+   "published_utc": "2026-12-02T02:20:00+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
+   "url": "https://www.wsj.com/world/middle-east/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-34b7a863?mod=rss_worldnews",
+   "summary": "Cargoes that slip through via land and sea routes are helping fund Tehran’s war effort and support its allies.",
+   "published_utc": "2026-12-02T02:00:00+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+   "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_Technology",
+   "summary": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
+   "published_utc": "2026-12-02T02:00:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+   "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413?mod=rss_markets_main",
+   "summary": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood.",
+   "published_utc": "2026-12-02T02:00:00+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Code-driven AI illustrations are more useful than images from image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "HN 376점 · 댓글 179개 · https://news.ycombinator.com/item?id=50724017",
+   "published_utc": "2026-12-02T01:56:11Z"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
+   "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+   "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+   "published_utc": "2026-12-02T01:29:14+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+   "url": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=rss_Technology",
+   "summary": "AI can speed up early stages of drug development, but testing effects on people still requires human volunteers.",
+   "published_utc": "2026-12-02T01:00:00+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+   "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+   "summary": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
+   "published_utc": "2026-12-02T00:50:42+00:00"
+  },
+  {
+   "source": "NYT-Business",
+   "title": "Warren Buffett Wanted Most People Investing in Index Funds",
+   "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+   "summary": "Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.",
+   "published_utc": "2026-12-02T00:31:48+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+   "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=rss_Technology",
+   "summary": "Kimberly Powell hasn’t been active at the company since reports surfaced of her affair with the chip maker’s CEO.",
+   "published_utc": "2026-12-02T00:04:00+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+   "url": "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1?mod=rss_worldnews",
+   "summary": "The incident at RAF Molesworth follows threats to multiple British bases used by the U.S.",
+   "published_utc": "2026-12-01T22:23:00+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "summary": "HN 341점 · 댓글 114개 · https://news.ycombinator.com/item?id=50720734",
+   "published_utc": "2026-12-01T20:39:45Z"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
+   "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews",
+   "summary": "Some 80 countries wanted to adopt a net-zero emissions framework for ships at a special International Maritime Organization meeting, but it wasn’t enough.",
+   "published_utc": "2026-12-01T20:26:00+00:00"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "‘What Should My Children Do?’ Review: Real Education In the Age of AI",
+   "url": "https://www.wsj.com/arts-culture/books/what-should-my-children-do-review-real-education-in-the-age-of-ai-86a5dc4d?mod=rss_Technology",
+   "summary": "Mathematics, critical thinking and literacy hone the mind and safeguard against the inherent uncertainty of AI’s development.",
+   "published_utc": "2026-12-01T19:45:00+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "summary": "HN 382점 · 댓글 156개 · https://news.ycombinator.com/item?id=50719485",
+   "published_utc": "2026-12-01T19:07:37Z"
+  },
+  {
+   "source": "WSJ-Tech",
+   "title": "Google’s AI School Push Runs Into Growing Backlash",
+   "url": "https://www.wsj.com/tech/ai/googles-ai-school-push-runs-into-growing-backlash-ab1157f7?mod=rss_Technology",
+   "summary": "A new class-action suit over “AI Mode” search and other tools joins an intensifying outcry from schools, policymakers and employees.",
+   "published_utc": "2026-12-01T19:04:00+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "summary": "HN 1684점 · 댓글 657개 · https://news.ycombinator.com/item?id=50718402",
+   "published_utc": "2026-12-01T17:52:30Z"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+   "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+   "summary": "The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.",
+   "published_utc": "2026-12-01T17:41:01+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "summary": "HN 292점 · 댓글 75개 · https://news.ycombinator.com/item?id=50717614",
+   "published_utc": "2026-12-01T17:06:27Z"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "summary": "HN 672점 · 댓글 150개 · https://news.ycombinator.com/item?id=50717444",
+   "published_utc": "2026-12-01T16:55:20Z"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+   "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+   "summary": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+   "published_utc": "2026-12-01T16:47:02+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "summary": "HN 442점 · 댓글 197개 · https://news.ycombinator.com/item?id=50717029",
+   "published_utc": "2026-12-01T16:27:59Z"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "summary": "HN 717점 · 댓글 389개 · https://news.ycombinator.com/item?id=50716305",
+   "published_utc": "2026-12-01T15:37:49Z"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+   "url": "https://www.wsj.com/world/india/india-votes-to-expand-parliament-reserving-a-third-of-seats-for-women-c4ab50d2?mod=rss_worldnews",
+   "summary": "The law would usher in the most sweeping changes to electoral representation in the world’s largest democracy in decades.",
+   "published_utc": "2026-12-01T15:07:00+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+   "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+   "summary": "The North Korean leader’s strategic value for both China and Russia has increased as Mr. Kim’s goal has remained unchanged: to be accepted as a nuclear power.",
+   "published_utc": "2026-12-01T15:06:26+00:00"
+  },
+  {
+   "source": "HackerNews",
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://hugo0.com/micromorts",
+   "summary": "HN 406점 · 댓글 209개 · https://news.ycombinator.com/item?id=50715275",
+   "published_utc": "2026-12-01T14:13:59Z"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "Kim Jong Un Rolls Into Beijing With More Leverage Than Ever",
+   "url": "https://www.wsj.com/world/asia/kim-jong-un-rolls-into-beijing-with-more-leverage-than-ever-cc2987c4?mod=rss_worldnews",
+   "summary": "Xi Jinping, fresh off a summit with Trump and Putin, welcomes the North Korean leader with fanfare.",
+   "published_utc": "2026-12-01T14:06:00+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+   "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=rss_worldnews",
+   "summary": "Plus: Amodei calls for ‘speed limits’ on self-improving AI and traders, in a U-turn, are now sending tons of copper from the U.S. to China.",
+   "published_utc": "2026-12-01T12:29:00+00:00"
+  },
+  {
+   "source": "WSJ-World",
+   "title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
+   "url": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_worldnews",
+   "summary": "More than 200,000 advanced Nvidia chips will be deployed to build out AI infrastructure in Israel as the U.S. ramps up exports of advanced American semiconductors to the region.",
+   "published_utc": "2026-12-01T10:43:00+00:00"
+  },
+  {
+   "source": "WSJ-Markets",
+   "title": "The Bond Market Is Flashing a New Warning on AI",
+   "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+   "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+   "published_utc": "2026-12-01T10:30:00+00:00"
+  },
+  {
+   "source": "NYT-World",
+   "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+   "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+   "summary": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+   "published_utc": "2026-12-01T10:12:31+00:00"
+  },
+  {
+   "source": "NYT-Technology",
+   "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+   "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+   "summary": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
+   "published_utc": "2026-12-01T10:03:57+00:00"
   },
   {
    "source": "WSJ-World",
@@ -133,235 +637,11 @@
    "published_utc": "2026-12-01T01:00:00+00:00"
   },
   {
-   "source": "NYT-Business",
-   "title": "Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree",
-   "url": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
-   "summary": "A 21-year-old from Virginia was arrested and faces charges including carjacking and burglary that authorities said occurred in Washington, D.C., on Thanksgiving morning.",
-   "published_utc": "2026-12-01T00:54:41+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-   "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_Technology",
-   "summary": "New findings point to risks for future systems, fueling broader concerns that AI might undermine the encryption that protects valuable data.",
-   "published_utc": "2026-12-01T00:14:00+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
-   "url": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=rss_Technology",
-   "summary": "As Nvidia faces inquiries over chip exports and affairs, its top lawyer finds himself defending the company he helped steer in Washington.",
-   "published_utc": "2026-12-01T00:10:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-   "url": "https://adventofpuzzles.io/",
-   "summary": "HN 224점 · 댓글 58개 · https://news.ycombinator.com/item?id=50708657",
-   "published_utc": "2026-12-01T00:01:11Z"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-   "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
-   "published_utc": "2026-11-30T23:28:16+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "A White House Ally Could Soon Assume Watchdog Role",
-   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-   "summary": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
-   "published_utc": "2026-11-30T23:25:30+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
-   "url": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
-   "summary": "Xi Jinping appears likely to host his North Korean counterpart in the coming days, at a time when the dictator is being courted by the U.S. and Russia.",
-   "published_utc": "2026-11-30T23:12:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Trump Administration Issues Blunt Warning About China Commercial Ties",
-   "url": "https://www.wsj.com/world/china/trump-administration-issues-blunt-warning-about-china-commercial-ties-27e43d67?mod=rss_worldnews",
-   "summary": "American businesses could face retaliation amid what U.S. agencies say is a deteriorating investment climate in China.",
-   "published_utc": "2026-11-30T23:07:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-   "summary": "HN 259점 · 댓글 127개 · https://news.ycombinator.com/item?id=50707904",
-   "published_utc": "2026-11-30T23:00:42Z"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-   "summary": "HN 408점 · 댓글 275개 · https://news.ycombinator.com/item?id=50707866",
-   "published_utc": "2026-11-30T22:58:26Z"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-   "url": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
-   "summary": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend trading starting in January.",
-   "published_utc": "2026-11-30T22:57:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "url": "https://cirg.org/statements/1/",
-   "summary": "HN 617점 · 댓글 319개 · https://news.ycombinator.com/item?id=50707834",
-   "published_utc": "2026-11-30T22:55:32Z"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "url": "https://bel.belfortlabs.com/",
-   "summary": "HN 178점 · 댓글 76개 · https://news.ycombinator.com/item?id=50707490",
-   "published_utc": "2026-11-30T22:27:19Z"
-  },
-  {
    "source": "NYT-Technology",
    "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
    "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
    "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
    "published_utc": "2026-11-30T22:12:39+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_Technology",
-   "summary": "Find insight on Nvidia, Anthropic, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
-   "published_utc": "2026-11-30T22:04:00+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "SpaceX and Tesla Get Closer to a Merger",
-   "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-   "summary": "Plus, tech stocks rally and equities rise",
-   "published_utc": "2026-11-30T21:28:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Writing a paper is no longer a signal",
-   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
-   "summary": "HN 225점 · 댓글 207개 · https://news.ycombinator.com/item?id=50706635",
-   "published_utc": "2026-11-30T21:27:13Z"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Usb2shell: Root on Linux from a USB Plug-In",
-   "url": "https://usb2shell.com/",
-   "summary": "HN 259점 · 댓글 113개 · https://news.ycombinator.com/item?id=50706614",
-   "published_utc": "2026-11-30T21:26:04Z"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Former President of France Loses Appeal in Graft Case",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
-   "summary": "Lawyers for Nicolas Sarkozy, who was found guilty of conspiring to seek campaign funding from the Libyan government of Col. Muammar el-Qaddafi, said he would lodge a further appeal.",
-   "published_utc": "2026-11-30T21:13:16+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-   "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-   "summary": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week.",
-   "published_utc": "2026-11-30T21:05:30+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-   "summary": "The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.",
-   "published_utc": "2026-11-30T21:00:58+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
-   "url": "https://www.wsj.com/finance/stocks/robinhood-plans-january-launch-of-weekend-trading-in-stocks-and-etfs-87b58e9a?mod=rss_markets_main",
-   "summary": "The company’s expansion is the latest move in a race among exchanges and brokerages to offer traders nonstop access to stocks.",
-   "published_utc": "2026-11-30T20:35:00+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
-   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-   "summary": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
-   "published_utc": "2026-11-30T20:32:26+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "CrowdGPT – A Collaboratively Trained AI",
-   "url": "https://www.crowdgpt.net/",
-   "summary": "HN 448점 · 댓글 169개 · https://news.ycombinator.com/item?id=50705136",
-   "published_utc": "2026-11-30T19:48:01Z"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-   "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-   "summary": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
-   "published_utc": "2026-11-30T19:35:04+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-   "summary": "A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.",
-   "published_utc": "2026-11-30T19:29:42+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Philip Emanuel Weidmann has died",
-   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-   "summary": "HN 502점 · 댓글 225개 · https://news.ycombinator.com/item?id=50704546",
-   "published_utc": "2026-11-30T19:15:22Z"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
-   "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
-   "summary": "Pamela Abdy and Michael De Luca will run their own film label, which will produce five movies a year.",
-   "published_utc": "2026-11-30T19:13:20+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
-   "url": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
-   "summary": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
-   "published_utc": "2026-11-30T19:12:52+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-   "summary": "HN 188점 · 댓글 142개 · https://news.ycombinator.com/item?id=50704184",
-   "published_utc": "2026-11-30T18:56:37Z"
-  },
-  {
-   "source": "HackerNews",
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-   "summary": "HN 241점 · 댓글 376개 · https://news.ycombinator.com/item?id=50704063",
-   "published_utc": "2026-11-30T18:49:06Z"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
-   "url": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
-   "summary": "Traders are filling containers with the metal and sending it across the world where buyers pay more.",
-   "published_utc": "2026-11-30T18:22:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "summary": "HN 219점 · 댓글 183개 · https://news.ycombinator.com/item?id=50703563",
-   "published_utc": "2026-11-30T18:11:45Z"
   },
   {
    "source": "WSJ-World",
@@ -371,41 +651,6 @@
    "published_utc": "2026-11-30T17:47:00+00:00"
   },
   {
-   "source": "NYT-Business",
-   "title": "Jensen Huang in the Hot Seat",
-   "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-   "summary": "Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.",
-   "published_utc": "2026-11-30T17:41:48+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
-   "summary": "The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.",
-   "published_utc": "2026-11-30T17:29:07+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
-   "url": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
-   "summary": "Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.",
-   "published_utc": "2026-11-30T16:49:17+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "A Visual Guide to Agent Harnesses",
-   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-   "summary": "HN 284점 · 댓글 47개 · https://news.ycombinator.com/item?id=50702171",
-   "published_utc": "2026-11-30T16:45:17Z"
-  },
-  {
-   "source": "NYT-World",
-   "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
-   "summary": "Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.",
-   "published_utc": "2026-11-30T16:23:15+00:00"
-  },
-  {
    "source": "NYT-Technology",
    "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
    "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
@@ -413,39 +658,11 @@
    "published_utc": "2026-11-30T16:08:48+00:00"
   },
   {
-   "source": "WSJ-Tech",
-   "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
-   "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a?mod=rss_Technology",
-   "summary": "Anthropic’s CEO said the company was delaying training of the company’s next generation model by at least six weeks.",
-   "published_utc": "2026-11-30T16:06:00+00:00"
-  },
-  {
    "source": "NYT-Technology",
    "title": "Why A.I. Is Pitting Schools Against Google",
    "url": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
    "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
    "published_utc": "2026-11-30T15:11:32+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "How Congress May Soon Reshape the AI Landscape",
-   "url": "https://www.wsj.com/cio-journal/how-congress-may-soon-reshape-the-ai-landscape-d005fc8e?mod=rss_Technology",
-   "summary": "Plus, a more muted Nvidia GTC this week as Jensen Huang prepares to brief lawmakers.",
-   "published_utc": "2026-11-30T14:12:00+00:00"
-  },
-  {
-   "source": "HackerNews",
-   "title": "We Must Pace the Frontier, Part 2",
-   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-   "summary": "HN 499점 · 댓글 989개 · https://news.ycombinator.com/item?id=50699609",
-   "published_utc": "2026-11-30T13:35:52Z"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
-   "url": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_Technology",
-   "summary": "Plus: SpaceX and Tesla close in on merger and importers prepare for new requirements coming next year.",
-   "published_utc": "2026-11-30T12:45:00+00:00"
   },
   {
    "source": "WSJ-World",
@@ -456,31 +673,10 @@
   },
   {
    "source": "HackerNews",
-   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-   "url": "https://github.com/QuixiAI/nvdriver",
-   "summary": "HN 881점 · 댓글 435개 · https://news.ycombinator.com/item?id=50698903",
-   "published_utc": "2026-11-30T12:24:47Z"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Companies With Wide Moats Are the Holy Grail of Investing",
-   "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
-   "summary": "Plus, Mr. Huang goes to Washington.",
-   "published_utc": "2026-11-30T11:29:00+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
-   "url": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=rss_Technology",
-   "summary": "",
-   "published_utc": "2026-11-30T10:55:00+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
-   "url": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
-   "summary": "Legal firms remain one of the last untapped white-collar areas for PE takeovers.",
-   "published_utc": "2026-11-30T10:30:00+00:00"
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "summary": "HN 645점 · 댓글 640개 · https://news.ycombinator.com/item?id=50698717",
+   "published_utc": "2026-11-30T11:52:50Z"
   },
   {
    "source": "WSJ-Markets",
@@ -488,27 +684,6 @@
    "url": "https://www.wsj.com/finance/stocks/the-dot-com-crash-was-good-for-housing-stocks-investors-are-betting-on-a-repeat-015cb2bf?mod=rss_markets_main",
    "summary": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates.",
    "published_utc": "2026-11-30T10:30:00+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option",
-   "url": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html",
-   "summary": "Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.",
-   "published_utc": "2026-11-30T10:02:35+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "What Taiwan Can Teach America About Building a Chip Industry",
-   "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
-   "summary": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.",
-   "published_utc": "2026-11-30T10:00:57+00:00"
-  },
-  {
-   "source": "NYT-World",
-   "title": "Are We Closer Than We Think to World War III?",
-   "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-   "summary": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
-   "published_utc": "2026-11-30T10:00:32+00:00"
   },
   {
    "source": "NYT-Technology",
@@ -519,24 +694,10 @@
   },
   {
    "source": "WSJ-Tech",
-   "title": "The Week That Will Show Washington’s AI Party Is Over",
-   "url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=rss_Technology",
-   "summary": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
-   "published_utc": "2026-11-30T01:35:00+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
    "title": "Does the Thought of Deleting Photos Give You Anxiety? You May Be a Digital Hoarder",
    "url": "https://www.wsj.com/tech/personal-tech/digital-hoarding-cybersecurity-risks-e54d9b91?mod=rss_Technology",
    "summary": "Refusing to clear old files and unread emails leaves people vulnerable to hackers corporate and chronic anxiety",
    "published_utc": "2026-11-29T17:00:00+00:00"
-  },
-  {
-   "source": "WSJ-Tech",
-   "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-   "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_Technology",
-   "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that.",
-   "published_utc": "2026-11-29T10:30:00+00:00"
   },
   {
    "source": "WSJ-Markets",
@@ -546,53 +707,11 @@
    "published_utc": "2026-11-29T10:30:00+00:00"
   },
   {
-   "source": "NYT-Business",
-   "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
-   "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
-   "summary": "The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.",
-   "published_utc": "2026-11-29T10:01:47+00:00"
-  },
-  {
-   "source": "NYT-Business",
-   "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-   "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
-   "published_utc": "2026-11-28T22:44:00+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
-   "url": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
-   "summary": "Several London-based executives are leaving as a top risk official oversees the cleanup from the bank’s trading hub.",
-   "published_utc": "2026-11-28T01:44:00+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
-   "url": "https://www.wsj.com/finance/banking/jpmorgan-plans-a-private-club-for-well-heeled-clients-in-a-1930s-branch-c609a03c?mod=rss_markets_main",
-   "summary": "The mansion-like historic structure is being renovated for lounges and a dining room, kitchen and bar, city documents show.",
-   "published_utc": "2026-11-28T00:00:00+00:00"
-  },
-  {
    "source": "WSJ-World",
    "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
    "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews",
    "summary": "Oil futures settled lower with traders weighing renewed threats to Middle Eastern supplies and awaiting a weekend meeting of the Organization of the Petroleum Exporting Countries and its allies to discuss output policy for 2027.",
    "published_utc": "2026-11-27T20:31:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
-   "url": "https://www.wsj.com/world/middle-east/u-s-strikes-vessel-attempting-blockade-run-near-iran-338439e4?mod=rss_worldnews",
-   "summary": "President Trump is pressuring Tehran’s economy as diplomatic talks hit a wall.",
-   "published_utc": "2026-11-27T19:07:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
-   "url": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca?mod=rss_worldnews",
-   "summary": "A public outcry over the TV investigation highlights the nation’s struggle to come to terms with allegations over how it fought the war in Gaza.",
-   "published_utc": "2026-11-27T18:00:00+00:00"
   },
   {
    "source": "NYT-Technology",
@@ -616,95 +735,11 @@
    "published_utc": "2026-11-27T10:30:00+00:00"
   },
   {
-   "source": "NYT-Technology",
-   "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-   "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-   "summary": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., where he is said to have developed the idea for Nvidia.",
-   "published_utc": "2026-11-27T10:17:23+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-   "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-   "summary": "Understanding the set of beliefs that drives the Silicon Valley vanguard.",
-   "published_utc": "2026-11-27T10:01:01+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Chinese Shares Lifted as Beijing Signals More Market Support",
-   "url": "https://www.wsj.com/finance/stocks/chinese-shares-lifted-as-beijing-signals-more-market-support-3a1d1468?mod=rss_worldnews",
-   "summary": "Authorities reiterated support for capital markets and vowed stabilization policies, amid increased volatility in global markets.",
-   "published_utc": "2026-11-27T07:22:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker",
-   "url": "https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_worldnews",
-   "summary": "Prime Minister Christopher Luxon needs support of newcomer Qiulae Wong’s Opportunity Party to form majority government.",
-   "published_utc": "2026-11-27T04:06:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "The AI Boom Looks Alive and Well in Asia",
-   "url": "https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697?mod=rss_worldnews",
-   "summary": "Stocks are having a wild ride thanks to the Nvidia affair, but AI-linked exports and investment are still driving growth—for now.",
-   "published_utc": "2026-11-27T03:00:00+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-   "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-   "summary": "The shipping halt, which hit four countries, follows a new U.S. rule that would require licenses for companies in the countries to buy advanced A.I. chips.",
-   "published_utc": "2026-11-27T02:45:41+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Iranian Drone Attack Kills Two Italians in Kuwait",
-   "url": "https://www.wsj.com/world/middle-east/iranian-drone-attack-kills-two-italians-in-kuwait-5e360a35?mod=rss_worldnews",
-   "summary": "The attack hit as technicians from Rheinmetall Italia worked on an air-defense system.",
-   "published_utc": "2026-11-26T18:24:00+00:00"
-  },
-  {
-   "source": "WSJ-World",
-   "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-   "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0?mod=rss_worldnews",
-   "summary": "Washington recently closed a remote-access loophole that helped Chinese companies tap in to computing power in the region.",
-   "published_utc": "2026-11-26T17:06:00+00:00"
-  },
-  {
    "source": "WSJ-Tech",
    "title": "What Makes a Perfect Apple? Readers Respond",
    "url": "https://www.wsj.com/arts-culture/food-cooking/what-makes-a-perfect-apple-readers-respond-f761c569?mod=rss_Technology",
    "summary": "Our reporter went on a quest to find the crispest apple. Readers have opinions.",
    "published_utc": "2026-11-26T13:00:00+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
-   "url": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
-   "summary": "For people steeped in the world of artificial intelligence, the topic could be a minefield at this year’s dinner.",
-   "published_utc": "2026-11-25T22:44:56+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
-   "url": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-   "summary": "The man, who drove a Toyota Corolla from a fleet leased to Lyft drivers, used orange cones to trap the self-driving vehicles before pelting them with eggs, the police said. No charges have been filed.",
-   "published_utc": "2026-11-25T21:36:35+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-   "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-   "summary": "As the share price drops, it could act as a brake on Silicon Valley’s frenzied investing in younger companies.",
-   "published_utc": "2026-11-25T21:30:58+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Jamie Dimon Loved Britain—Until It Raised Taxes on JPMorgan",
-   "url": "https://www.wsj.com/finance/banking/jamie-dimon-loved-britainuntil-it-raised-taxes-on-jpmorgan-3462d7b6?mod=rss_markets_main",
-   "summary": "The chief executive wants to strike back against the U.K. after its cash-strapped government targeted banks for extra revenue.",
-   "published_utc": "2026-11-25T18:24:00+00:00"
   },
   {
    "source": "WSJ-Markets",
@@ -714,53 +749,11 @@
    "published_utc": "2026-11-25T10:30:00+00:00"
   },
   {
-   "source": "NYT-Technology",
-   "title": "How to Use Your Apps With Fewer Taps",
-   "url": "https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html",
-   "summary": "With pop-up menus and widgets, your phone or tablet gives you quick ways to check information and get things done with less effort.",
-   "published_utc": "2026-11-25T10:03:56+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
-   "url": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html",
-   "summary": "A day after returning to his company, Mr. Huang acknowledged that he had violated Nvidia’s code of conduct and “made some terrible mistakes.”",
-   "published_utc": "2026-11-24T21:46:11+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang",
-   "url": "https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html",
-   "summary": "The woman whose role has become a focus of the Nvidia spying saga grew up in a small town built around a weapons factory. Her jump to finance and the tech world paralleled China’s own.",
-   "published_utc": "2026-11-24T19:19:59+00:00"
-  },
-  {
    "source": "WSJ-Tech",
    "title": "How Can We Still Be Making These 10 Cybersecurity Mistakes?",
    "url": "https://www.wsj.com/tech/cybersecurity/ommon-cybersecurity-mistakes-vulnerabilities-6f91faf9?mod=rss_Technology",
    "summary": "People have been warned for decades where the biggest vulnerabilities are. And yet, many refuse to do anything about it.",
    "published_utc": "2026-11-24T19:00:00+00:00"
-  },
-  {
-   "source": "NYT-Technology",
-   "title": "With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board",
-   "url": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html",
-   "summary": "Nvidia’s board said Mr. Huang would not be back. But President Trump, who pushed for Mr. Huang’s reinstatement, effectively overrode the board, governance experts said.",
-   "published_utc": "2026-11-24T15:40:14+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "For Better or Worse, the Fate of the AI Boom Is in Nvidia’s Hands",
-   "url": "https://www.wsj.com/tech/ai/for-better-or-worse-the-fate-of-the-ai-boom-is-in-nvidias-hands-d0f88970?mod=rss_markets_main",
-   "summary": "An emboldened Jensen Huang could build up risks for the next crisis.",
-   "published_utc": "2026-11-24T10:30:00+00:00"
-  },
-  {
-   "source": "WSJ-Markets",
-   "title": "Disney Bets Big on Streaming. Just Don’t Ask What It Costs.",
-   "url": "https://www.wsj.com/finance/disney-bets-big-on-streaming-just-dont-ask-what-it-costs-4b33553a?mod=rss_markets_main",
-   "summary": "More content, sports and maybe a free tier aim to make streaming a growth engine.",
-   "published_utc": "2026-11-23T10:30:00+00:00"
   }
  ]
 }
